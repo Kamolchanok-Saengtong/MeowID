@@ -73,9 +73,9 @@ final class StatusMenu: NSObject, NSMenuDelegate {
         }.state = startsAtLogin ? .on : .off
         menu.addItem(.separator())
         if rules.isGuarding(at: Date()) {
-            add("Quit FacePeek...") { Self.ifOwner("quit and stop locking apps") { NSApp.terminate(nil) } }
+            add("Quit MeowID...") { Self.ifOwner("quit and stop locking apps") { NSApp.terminate(nil) } }
         } else {
-            add("Quit FacePeek") { NSApp.terminate(nil) }
+            add("Quit MeowID") { NSApp.terminate(nil) }
         }
     }
 

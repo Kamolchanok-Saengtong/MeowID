@@ -1,7 +1,7 @@
 import Foundation
 
-/// Apps FacePeek can lock. Finder, System Settings and Terminal are left out on
-/// purpose: they are needed to fix or stop FacePeek if something goes wrong.
+/// Apps MeowID can lock. Finder, System Settings and Terminal are left out on
+/// purpose: they are needed to fix or stop MeowID if something goes wrong.
 enum LockableApp: String, CaseIterable, Sendable {
     case notes = "com.apple.Notes"
     case photos = "com.apple.Photos"

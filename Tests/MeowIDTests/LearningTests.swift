@@ -1,5 +1,5 @@
 import XCTest
-@testable import FacePeek
+@testable import MeowID
 
 final class LearningTests: XCTestCase {
     private let me = Embedding([1, 0])
@@ -52,7 +52,7 @@ final class LearningTests: XCTestCase {
     func testMemoryIsEncryptedAndComesBack() throws {
         FaceMemory.neverAskForPassword()
         let folder = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
-        let memory = FaceMemory(file: folder.appending(path: "face.bin"), service: "com.facepeek.tests")
+        let memory = FaceMemory(file: folder.appending(path: "face.bin"), service: "com.meowid.tests")
         defer { memory.forget(); try? FileManager.default.removeItem(at: folder) }
 
         XCTAssertFalse(memory.exists)

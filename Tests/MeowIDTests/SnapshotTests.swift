@@ -1,7 +1,7 @@
 import CoreImage
 import SwiftUI
 import XCTest
-@testable import FacePeek
+@testable import MeowID
 
 /// Draws the interface over a test photo, for checking by eye:
 ///   SNAPSHOT_PHOTO=/photo.png SNAPSHOT_DIR=/folder swift test --filter SnapshotTests

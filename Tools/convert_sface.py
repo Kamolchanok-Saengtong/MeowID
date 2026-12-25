@@ -32,7 +32,7 @@ model = ct.convert(
     minimum_deployment_target=ct.target.macOS14,
     convert_to="mlprogram",
 )
-model.author = "OpenCV Zoo (SFace), converted for FacePeek"
+model.author = "OpenCV Zoo (SFace), converted for MeowID"
 model.license = "Apache License 2.0"
 model.short_description = "Turns an aligned 112x112 face into a 128-number embedding."
 model.save(TARGET)

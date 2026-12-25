@@ -12,7 +12,7 @@ final class AppLocker {
     var onBlocked: (LockableApp) -> Void = { _ in }
 
     private let defaults: UserDefaults
-    private let log = Logger(subsystem: "com.facepeek.app", category: "lock")
+    private let log = Logger(subsystem: "com.meowid.app", category: "lock")
     private var relockTimers: [LockableApp: Timer] = [:]
     private var resumeTimer: Timer?
 

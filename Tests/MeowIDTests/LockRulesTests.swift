@@ -1,5 +1,5 @@
 import XCTest
-@testable import FacePeek
+@testable import MeowID
 
 final class LockRulesTests: XCTestCase {
     private let now = Date(timeIntervalSinceReferenceDate: 800_000_000)

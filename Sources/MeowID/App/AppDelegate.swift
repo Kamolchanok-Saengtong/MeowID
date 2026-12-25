@@ -31,7 +31,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
             guard let self else { return }
             island.welcome(model.name, on: window?.screen)
             // One of the sounds that come with macOS. To change it without a rebuild:
-            // defaults write com.facepeek.app sound Glass
+            // defaults write com.meowid.app sound Glass
             NSSound(named: UserDefaults.standard.string(forKey: "sound") ?? "Funk")?.play()
         }
         model.onGreeted = { [weak self] in self?.window?.close() }
@@ -70,7 +70,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
     private func openWindow(unlocking app: LockableApp? = nil, greeting: Bool = false) {
         if window == nil {
             let window = NSWindow(contentViewController: NSHostingController(rootView: CameraView(model: model)))
-            window.title = "FacePeek"
+            window.title = "MeowID"
             window.styleMask = [.titled, .closable]
             window.isReleasedWhenClosed = false
             window.titlebarAppearsTransparent = true

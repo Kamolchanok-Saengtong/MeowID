@@ -2,10 +2,10 @@
 import PackageDescription
 
 let package = Package(
-    name: "FacePeek",
+    name: "MeowID",
     platforms: [.macOS(.v14)],
     targets: [
-        .executableTarget(name: "FacePeek"),
-        .testTarget(name: "FacePeekTests", dependencies: ["FacePeek"]),
+        .executableTarget(name: "MeowID"),
+        .testTarget(name: "MeowIDTests", dependencies: ["MeowID"]),
     ]
 )

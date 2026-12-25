@@ -83,7 +83,7 @@ enum PixelArt {
             return true
         }
         image.isTemplate = true
-        image.accessibilityDescription = "FacePeek"
+        image.accessibilityDescription = "MeowID"
         return image
     }()
 }

@@ -1,5 +1,5 @@
 import XCTest
-@testable import FacePeek
+@testable import MeowID
 
 final class BlinkTests: XCTestCase {
     /// Feeds eye openings at 15 per second and counts the blinks.

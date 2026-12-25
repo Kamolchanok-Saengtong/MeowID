@@ -49,7 +49,7 @@ final class CameraModel {
     @ObservationIgnored private var known: KnownFace?
     @ObservationIgnored private let memory: FaceMemory
     @ObservationIgnored private let defaults: UserDefaults
-    @ObservationIgnored private let log = Logger(subsystem: "com.facepeek.app", category: "face")
+    @ObservationIgnored private let log = Logger(subsystem: "com.meowid.app", category: "face")
     @ObservationIgnored private(set) lazy var camera = CameraService { [weak self] update in
         Task { @MainActor in self?.apply(update) }
     }
@@ -149,10 +149,10 @@ final class CameraModel {
     }
 
     /// Always needs Touch ID, even with no saved face. Otherwise someone could
-    /// delete the saved file and teach FacePeek their own face.
+    /// delete the saved file and teach MeowID their own face.
     func learn() {
         Task {
-            guard await isOwner(reason: "teach FacePeek a face") else { return }
+            guard await isOwner(reason: "teach MeowID a face") else { return }
             reset(to: .learning)
             learnStep = .straight
             camera.start(.learn(LearnSession()), onFailure: failed)
@@ -162,7 +162,7 @@ final class CameraModel {
     func openSettings() {
         guard known != nil else { return }
         Task {
-            guard await isOwner(reason: "change FacePeek's settings") else { return }
+            guard await isOwner(reason: "change MeowID's settings") else { return }
             reset(to: .settings)
         }
     }

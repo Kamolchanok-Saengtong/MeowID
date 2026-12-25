@@ -39,9 +39,9 @@ final class CameraService: NSObject, @unchecked Sendable {
     static let secondsBetweenSamples = 0.25
 
     let session = AVCaptureSession()
-    private let queue = DispatchQueue(label: "FacePeek.camera")
+    private let queue = DispatchQueue(label: "MeowID.camera")
     private let onUpdate: @Sendable (ScanUpdate) -> Void
-    private let log = Logger(subsystem: "com.facepeek.app", category: "camera")
+    private let log = Logger(subsystem: "com.meowid.app", category: "camera")
     private var isConfigured = false
     private var lastCheck = -Double.infinity
     private var lastSample = -Double.infinity

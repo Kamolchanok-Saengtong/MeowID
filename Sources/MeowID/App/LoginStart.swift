@@ -1,7 +1,7 @@
 import Foundation
 import ServiceManagement
 
-/// Starts FacePeek when the Mac starts; without it nothing is locked after a restart.
+/// Starts MeowID when the Mac starts; without it nothing is locked after a restart.
 @MainActor
 enum LoginStart {
     private static let refusedKey = "loginStartRefused"
@@ -16,6 +16,6 @@ enum LoginStart {
     static func turnOnIfNotRefused() {
         guard !UserDefaults.standard.bool(forKey: refusedKey),
               [.notRegistered, .notFound].contains(SMAppService.mainApp.status) else { return }
-        do { try SMAppService.mainApp.register() } catch { NSLog("FacePeek: start at login failed: %@", "\(error)") }
+        do { try SMAppService.mainApp.register() } catch { NSLog("MeowID: start at login failed: %@", "\(error)") }
     }
 }

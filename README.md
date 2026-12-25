@@ -1,4 +1,4 @@
-# MeowID (FacePeek)
+# MeowID
 
 A small, pastel pink macOS menu bar app that hides chosen apps until it recognizes your face. With pixel cats.
 
@@ -14,7 +14,7 @@ A small, pastel pink macOS menu bar app that hides chosen apps until it recogniz
 Needs macOS 14 or later and Xcode.
 
 ```
-./build.sh     # builds and opens dist/FacePeek.app
+./build.sh     # builds and opens dist/MeowID.app
 swift test     # runs the tests
 ```
 

@@ -32,8 +32,8 @@ struct FaceMemory: Sendable {
     let service: String
 
     static let standard = FaceMemory(
-        file: URL.applicationSupportDirectory.appending(path: "FacePeek/face.bin"),
-        service: "com.facepeek.app.face-key"
+        file: URL.applicationSupportDirectory.appending(path: "MeowID/face.bin"),
+        service: "com.meowid.app.face-key"
     )
 
     private struct Contents: Codable {

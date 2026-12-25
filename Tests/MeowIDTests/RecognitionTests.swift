@@ -1,7 +1,7 @@
 import CoreImage
 import CoreML
 import XCTest
-@testable import FacePeek
+@testable import MeowID
 
 final class RecognitionTests: XCTestCase {
     func testAlignmentUndoesTurnScaleAndMove() {
