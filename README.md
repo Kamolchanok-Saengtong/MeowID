@@ -2,6 +2,15 @@
 
 A small, pastel pink macOS menu bar app that hides chosen apps until it recognizes your face. With pixel cats.
 
+<p align="center">
+  <a href="https://kamolchanok-saengtong.github.io/MeowID/"><img src="docs/meowid.gif" width="576" alt="Pixel animation: MeowID hides Notes, finds a face, straightens it, turns it into 128 numbers, compares them, waits for a blink, then opens Notes"></a>
+</p>
+<p align="center">
+  <a href="https://kamolchanok-saengtong.github.io/MeowID/"><img src="docs/play.png" width="308" alt="Play with the MeowID cat"></a>
+</p>
+
+Click the picture to try it: choose who is at the camera, make the cat stricter, blink, and see the code behind each step. It runs in your browser and never uses your camera.
+
 - Locks Notes by default; Photos, Messages and Notion are optional
 - Learns your face from 7 angles and asks for a blink
 - Touch ID is always the backup
