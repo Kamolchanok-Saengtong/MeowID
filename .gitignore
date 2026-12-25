@@ -1,0 +1,13 @@
+.build/
+dist/
+.DS_Store
+Tools/venv/
+Tools/work/
+.vscode/
+.swiftpm/
+# Never publish face data or keys
+face.bin
+*.p12
+*.pem
+*.key
+.env*
